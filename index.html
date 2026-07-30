@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shambhavi Puttane — AI Engineer, Airwallex</title>
+<style>
+  :root{
+    --bg:#F6F7FB; --surface:#FFFFFF; --ink:#16192B; --muted:#575D75;
+    --line:#E4E6F0; --accent:#3A54D6; --chip:#ECEEF9;
+    --font-sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    --font-mono:ui-monospace,"SF Mono","Cascadia Code","Roboto Mono",Menlo,Consolas,monospace;
+    --maxw:780px;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{--bg:#0D0F1A; --surface:#151827; --ink:#E9EBF5; --muted:#9096B0;
+      --line:#23273A; --accent:#6E86F0; --chip:#191d2e;}
+  }
+  :root[data-theme="light"]{--bg:#F6F7FB; --surface:#FFFFFF; --ink:#16192B; --muted:#575D75; --line:#E4E6F0; --accent:#3A54D6; --chip:#ECEEF9;}
+  :root[data-theme="dark"]{--bg:#0D0F1A; --surface:#151827; --ink:#E9EBF5; --muted:#9096B0; --line:#23273A; --accent:#6E86F0; --chip:#191d2e;}
+  *{box-sizing:border-box;}
+  body{background:var(--bg);color:var(--ink);font-family:var(--font-sans);line-height:1.65;-webkit-font-smoothing:antialiased;margin:0;}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:clamp(2rem,5vw,4rem) clamp(1.1rem,4vw,1.75rem) 4rem;}
+  a{color:var(--accent);text-decoration:none;}
+  a:hover{text-decoration:underline;text-underline-offset:3px;}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px;}
+  .eyebrow{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0;}
+  header{border-bottom:1px solid var(--line);padding-bottom:1.9rem;margin-bottom:2.4rem;}
+  .name{font-size:.8rem;font-family:var(--font-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0 0 1.1rem;}
+  h1{font-size:clamp(1.7rem,4.4vw,2.55rem);line-height:1.1;font-weight:640;margin:.1rem 0;letter-spacing:-.015em;text-wrap:balance;max-width:17ch;}
+  h1 em{font-style:normal;color:var(--accent);}
+  .sub{color:var(--muted);font-size:1.02rem;margin:.85rem 0 0;max-width:58ch;}
+  .contact{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;margin-top:1.4rem;font-family:var(--font-mono);font-size:.8rem;}
+  .contact span{color:var(--muted);}
+  .glance{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:0 0 2.9rem;}
+  .tile{background:var(--surface);padding:1.05rem 1.15rem;}
+  .tile b{display:block;font-size:1.05rem;font-weight:650;letter-spacing:-.01em;}
+  .tile small{color:var(--muted);font-size:.82rem;line-height:1.45;display:block;margin-top:.2rem;}
+  .lede{font-size:1.05rem;color:var(--ink);margin:0 0 2rem;max-width:60ch;}
+  .lede strong{font-weight:620;}
+  h2.section{font-size:.78rem;font-family:var(--font-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 1rem;font-weight:500;}
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.2rem;}
+  .qchip{font-family:var(--font-sans);font-size:.86rem;padding:.5rem .85rem;border-radius:999px;background:var(--surface);color:var(--muted);border:1px solid var(--line);cursor:pointer;transition:background .15s ease,color .15s ease,border-color .15s ease;}
+  .qchip:hover{color:var(--ink);}
+  .qchip[aria-selected="true"]{background:var(--accent);color:#fff;border-color:var(--accent);}
+  .panel{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:10px;padding:1.5rem 1.6rem;min-height:150px;}
+  .panel .eyebrow{margin-bottom:.55rem;}
+  .panel h3{font-size:1.18rem;font-weight:620;margin:0 0 .55rem;letter-spacing:-.01em;line-height:1.25;}
+  .panel p{margin:0;color:var(--muted);font-size:.97rem;}
+  .panel p a{font-weight:500;}
+  @media (prefers-reduced-motion:no-preference){.panel{transition:opacity .18s ease;}.panel.fade{opacity:0;}}
+  .chipsrow{display:flex;flex-wrap:wrap;gap:.4rem;margin:2.4rem 0 0;}
+  .tchip{font-family:var(--font-mono);font-size:.74rem;padding:.32rem .6rem;border-radius:6px;background:var(--chip);color:var(--muted);border:1px solid var(--line);}
+  footer{margin-top:3rem;padding-top:1.7rem;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:.6rem 1.5rem;font-family:var(--font-mono);font-size:.8rem;}
+  .foot-note{color:var(--muted);font-size:.8rem;margin-top:1.1rem;line-height:1.5;}
+  @media (max-width:560px){.glance{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="name">Shambhavi Puttane · She/Her</p>
+    <p class="eyebrow">Fit brief — AI Engineer, Airwallex</p>
+    <h1>Agents that <em>do the financial busywork</em>, reliably.</h1>
+    <p class="sub">Your team automates payments, bookkeeping, and tax with agentic AI. That's the exact kind of system I build, end to end, with evaluation baked in. Pick what matters most to you.</p>
+    <div class="contact">
+      <a href="https://www.linkedin.com/in/shambhavi-puttane">linkedin.com/in/shambhavi-puttane</a>
+      <a href="https://github.com/Sham-puttane">github.com/Sham-puttane</a>
+      <span>pshambhavi2@gmail.com</span>
+    </div>
+  </header>
+
+  <div class="glance">
+    <div class="tile"><b>Agentic + eval</b><small>Multi-agent systems with LangGraph and Claude Code, plus LLM-as-Judge evaluation</small></div>
+    <div class="tile"><b>Fintech-flavored</b><small>A GraphRAG financial planner and fraud detection on real transaction data</small></div>
+    <div class="tile"><b>Production</b><small>A live LLM assistant serving real stakeholders, served via FastAPI on AWS</small></div>
+    <div class="tile"><b>4.0 GPA</b><small>MS Data Science, Analytics &amp; Engineering, Arizona State University</small></div>
+  </div>
+
+  <p class="lede">The role is architecting AI agents, choosing the right technique across the spectrum, and building systems that <strong>improve with usage and hold up in production</strong>. That's how I already work. Here's the map, and I'm open to relocating.</p>
+
+  <h2 class="section">Select what matters most to you</h2>
+  <div class="chips" role="tablist" aria-label="What matters most">
+    <button class="qchip" data-id="agents" role="tab" aria-selected="true">Agentic frameworks</button>
+    <button class="qchip" data-id="reason" role="tab" aria-selected="false">Reasoning &amp; tool use</button>
+    <button class="qchip" data-id="spectrum" role="tab" aria-selected="false">RAG &amp; fine-tuning</button>
+    <button class="qchip" data-id="eval" role="tab" aria-selected="false">Eval &amp; monitoring</button>
+    <button class="qchip" data-id="fintech" role="tab" aria-selected="false">Fintech domain</button>
+    <button class="qchip" data-id="ship" role="tab" aria-selected="false">Ship end-to-end</button>
+  </div>
+  <div class="panel" id="panel" role="tabpanel" aria-live="polite"></div>
+
+  <div class="chipsrow" aria-label="Toolset">
+    <span class="tchip">Python</span><span class="tchip">LangGraph</span><span class="tchip">LangChain</span>
+    <span class="tchip">Claude Code</span><span class="tchip">RAG</span><span class="tchip">LoRA fine-tuning</span>
+    <span class="tchip">LLM-as-Judge</span><span class="tchip">PyTorch</span><span class="tchip">FastAPI</span>
+    <span class="tchip">Docker</span><span class="tchip">AWS</span>
+  </div>
+
+  <footer>
+    <a href="https://github.com/Sham-puttane/resume">Full resume →</a>
+    <a href="https://github.com/Sham-puttane">All projects on GitHub →</a>
+    <a href="https://www.linkedin.com/in/shambhavi-puttane">Connect on LinkedIn →</a>
+  </footer>
+  <p class="foot-note">Found the team through Tri's post. On-site/hybrid in San Francisco works for me, and I'm open to relocating. Happy to share more or hop on a quick call whenever it's useful.</p>
+</div>
+
+<script>
+  var DATA = {
+    agents: {eyebrow:"Agentic frameworks & orchestration", h:"Multi-agent systems, built and shipped",
+      p:'A <a href="https://github.com/19Gautham/context-aware-summarization">multi-agent framework</a> orchestrating specialized models with LangGraph, and <a href="https://github.com/Sham-puttane/rate_my_rep">RateMyRep</a>, a live agentic pipeline built with Claude Code that drives multiple tools end to end with PostgreSQL-backed state.'},
+    reason: {eyebrow:"Reasoning & tool use", h:"Agents that call tools and recover",
+      p:'Chain-of-Thought reasoning and function-calling wired into real workflows, with error handling for malformed model outputs. RateMyRep integrates a web-scraping agent and multiple models to extract, classify, and reconcile data across 30+ sources.'},
+    spectrum: {eyebrow:"The right technique for the problem", h:"RAG, fine-tuning, or prompting",
+      p:'I pick pragmatically: RAG and GraphRAG for grounded retrieval, LoRA fine-tuning via Hugging Face Accelerate for task-specific behavior, and Chain-of-Thought or few-shot prompting where that is enough. Same spectrum your JD describes.'},
+    eval: {eyebrow:"Eval & monitoring", h:"Systems that improve with usage",
+      p:'LLM-as-Judge scoring for relevance, grounding, and faithfulness, plus faithfulness verification to catch outputs that look right but are not. I build the evaluation loop first, so quality is measured and compounds, not guessed.'},
+    fintech: {eyebrow:"Fintech domain", h:"Comfortable with financial data",
+      p:'A <a href="https://github.com/Sham-puttane/pennypath_innovationhack2.0">GraphRAG financial planner</a> built on a knowledge graph from verified financial documents, and <a href="https://github.com/Sham-puttane/Threat-Detection-with-Explanaible-AI">fraud detection</a> on real transaction data with explainability. Automating financial busywork is squarely in my interest.'},
+    ship: {eyebrow:"Ship end-to-end", h:"Zero-to-one, in production",
+      p:'Every project above is built end to end by me, from data and models to API and deploy, including a <a href="https://github.com/Sham-puttane/Decoding-Hospital-Bills---A-Smart-QA-System-for-Machine-Readable-Price-Transparency-Data">public QA system</a> served via FastAPI on AWS. I move fast and own outcomes.'}
+  };
+  var order = ["agents","reason","spectrum","eval","fintech","ship"];
+  var panel = document.getElementById("panel");
+  var chips = Array.prototype.slice.call(document.querySelectorAll(".qchip"));
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function render(id){var d=DATA[id];panel.innerHTML='<p class="eyebrow">'+d.eyebrow+'</p><h3>'+d.h+'</h3><p>'+d.p+'</p>';}
+  function select(id){
+    chips.forEach(function(c){c.setAttribute("aria-selected",c.dataset.id===id?"true":"false");});
+    if(reduce){render(id);return;}
+    panel.classList.add("fade");
+    setTimeout(function(){render(id);panel.classList.remove("fade");},140);
+  }
+  chips.forEach(function(c){
+    c.addEventListener("click",function(){select(c.dataset.id);});
+    c.addEventListener("keydown",function(e){
+      var i=order.indexOf(c.dataset.id);
+      if(e.key==="ArrowRight"||e.key==="ArrowDown"){e.preventDefault();var n=chips[(i+1)%chips.length];n.focus();select(n.dataset.id);}
+      if(e.key==="ArrowLeft"||e.key==="ArrowUp"){e.preventDefault();var p=chips[(i-1+chips.length)%chips.length];p.focus();select(p.dataset.id);}
+    });
+  });
+  render("agents");
+</script>
+</body>
+</html>
